@@ -7,3 +7,4 @@ build/
 deploy/*.env
 deploy/deploy.conf
 *.sqlite3
+CLAUDE.local.md
