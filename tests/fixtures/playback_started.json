@@ -1,0 +1,37 @@
+{
+  "context": {
+    "AudioPlayer": {
+      "offsetInMilliseconds": 0,
+      "playerActivity": "PLAYING",
+      "token": "bb337993-29e3-47f3-94f8-672671c4530c"
+    },
+    "Extensions": {
+      "available": {}
+    },
+    "System": {
+      "apiAccessToken": "test-token",
+      "apiEndpoint": "https://api.amazonalexa.com",
+      "application": {
+        "applicationId": "amzn1.ask.skill.00000000-0000-0000-0000-000000000000"
+      },
+      "device": {
+        "deviceId": "amzn1.ask.device.TEST",
+        "supportedInterfaces": {
+          "AudioPlayer": {}
+        }
+      },
+      "user": {
+        "userId": "amzn1.ask.account.TEST"
+      }
+    }
+  },
+  "request": {
+    "locale": "en-US",
+    "offsetInMilliseconds": 0,
+    "requestId": "amzn1.echo-api.request.0e9a3306-7b57-418c-bc03-1090e07c2620",
+    "timestamp": "2026-10-24T18:55:17Z",
+    "token": "bb337993-29e3-47f3-94f8-672671c4530c",
+    "type": "AudioPlayer.PlaybackStarted"
+  },
+  "version": "1.0"
+}

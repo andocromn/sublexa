@@ -1,0 +1,4 @@
+# Copy to deploy/deploy.conf (not committed) and fill in.
+HOST=you@music.example.org
+# Proxy for pip on the server, if it can't reach PyPI directly. Leave empty if not.
+PROXY=

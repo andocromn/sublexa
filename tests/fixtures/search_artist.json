@@ -1,0 +1,113 @@
+{
+  "context": {
+    "AudioPlayer": {
+      "playerActivity": "IDLE"
+    },
+    "Extensions": {
+      "available": {}
+    },
+    "System": {
+      "apiAccessToken": "test-token",
+      "apiEndpoint": "https://api.amazonalexa.com",
+      "application": {
+        "applicationId": "amzn1.ask.skill.00000000-0000-0000-0000-000000000000"
+      },
+      "device": {
+        "deviceId": "amzn1.ask.device.TEST",
+        "supportedInterfaces": {
+          "AudioPlayer": {}
+        }
+      },
+      "user": {
+        "userId": "amzn1.ask.account.TEST"
+      }
+    }
+  },
+  "request": {
+    "intent": {
+      "confirmationStatus": "NONE",
+      "name": "AMAZON.SearchAction<object@MusicCreativeWork>",
+      "slots": {
+        "object.byArtist": {
+          "confirmationStatus": "NONE",
+          "name": "object.byArtist"
+        },
+        "object.byArtist.name": {
+          "confirmationStatus": "NONE",
+          "name": "object.byArtist.name",
+          "slotValue": {
+            "type": "Simple",
+            "value": "Killswitch engage"
+          },
+          "source": "USER",
+          "value": "Killswitch engage"
+        },
+        "object.contentSource": {
+          "confirmationStatus": "NONE",
+          "name": "object.contentSource"
+        },
+        "object.contentSource.name": {
+          "confirmationStatus": "NONE",
+          "name": "object.contentSource.name"
+        },
+        "object.contentSource.owner.name": {
+          "confirmationStatus": "NONE",
+          "name": "object.contentSource.owner.name"
+        },
+        "object.contentSource.type": {
+          "confirmationStatus": "NONE",
+          "name": "object.contentSource.type"
+        },
+        "object.genre": {
+          "confirmationStatus": "NONE",
+          "name": "object.genre"
+        },
+        "object.inAlbum.type": {
+          "confirmationStatus": "NONE",
+          "name": "object.inAlbum.type"
+        },
+        "object.inLanguage.name": {
+          "confirmationStatus": "NONE",
+          "name": "object.inLanguage.name"
+        },
+        "object.name": {
+          "confirmationStatus": "NONE",
+          "name": "object.name"
+        },
+        "object.owner.name": {
+          "confirmationStatus": "NONE",
+          "name": "object.owner.name"
+        },
+        "object.select": {
+          "confirmationStatus": "NONE",
+          "name": "object.select"
+        },
+        "object.sort": {
+          "confirmationStatus": "NONE",
+          "name": "object.sort"
+        },
+        "object.type": {
+          "confirmationStatus": "NONE",
+          "name": "object.type"
+        }
+      }
+    },
+    "locale": "en-US",
+    "requestId": "amzn1.echo-api.request.09824ba9-6b04-43e8-83ad-c0cc0cd0af6a",
+    "timestamp": "2026-10-24T18:55:10Z",
+    "type": "IntentRequest"
+  },
+  "session": {
+    "affiliatedResources": [],
+    "application": {
+      "applicationId": "amzn1.ask.skill.00000000-0000-0000-0000-000000000000"
+    },
+    "attributes": {},
+    "new": true,
+    "sessionId": "amzn1.echo-api.session.TEST",
+    "user": {
+      "userId": "amzn1.ask.account.TEST"
+    }
+  },
+  "version": "1.0"
+}

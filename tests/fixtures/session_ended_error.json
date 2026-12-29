@@ -1,0 +1,123 @@
+{
+  "context": {
+    "AlexaDisplayWindowComponent": {
+      "defaultWindowId": "medHub",
+      "focusedInstanceId": null,
+      "instances": [
+        {
+          "configuration": {
+            "interactionMode": "hub",
+            "sizeConfigurationId": "medHubSize"
+          },
+          "id": "medHub",
+          "templateId": "medHub",
+          "timeSinceLastInteractionInMilliseconds": -1,
+          "token": null
+        }
+      ],
+      "visibleInstanceIds": null
+    },
+    "AudioPlayer": {
+      "playerActivity": "IDLE"
+    },
+    "Extensions": {
+      "available": {
+        "aplext:backstack:10": {}
+      }
+    },
+    "System": {
+      "apiAccessToken": "test-token",
+      "apiEndpoint": "https://api.amazonalexa.com",
+      "application": {
+        "applicationId": "amzn1.ask.skill.00000000-0000-0000-0000-000000000000"
+      },
+      "device": {
+        "deviceId": "amzn1.ask.device.TEST",
+        "supportedInterfaces": {
+          "AudioPlayer": {}
+        }
+      },
+      "user": {
+        "userId": "amzn1.ask.account.TEST"
+      }
+    },
+    "Viewport": {
+      "currentPixelHeight": 800,
+      "currentPixelWidth": 1280,
+      "dpi": 160,
+      "experiences": [
+        {
+          "arcMinuteHeight": 162,
+          "arcMinuteWidth": 221,
+          "canResize": false,
+          "canRotate": false
+        }
+      ],
+      "keyboard": [
+        "DIRECTION"
+      ],
+      "mode": "HUB",
+      "pixelHeight": 800,
+      "pixelWidth": 1280,
+      "shape": "RECTANGLE",
+      "touch": [
+        "SINGLE"
+      ],
+      "video": {
+        "codecs": [
+          "H_264_42",
+          "H_264_41"
+        ]
+      }
+    },
+    "Viewports": [
+      {
+        "canRotate": false,
+        "configuration": {
+          "current": {
+            "mode": "HUB",
+            "size": {
+              "pixelHeight": 800,
+              "pixelWidth": 1280,
+              "type": "DISCRETE"
+            },
+            "video": {
+              "codecs": [
+                "H_264_42",
+                "H_264_41"
+              ]
+            }
+          }
+        },
+        "dpi": 160,
+        "id": "medHub",
+        "presentationType": "OVERLAY",
+        "shape": "RECTANGLE",
+        "type": "APL"
+      }
+    ]
+  },
+  "request": {
+    "error": {
+      "message": "An exception occurred while dispatching the request to the skill.",
+      "type": "INVALID_RESPONSE"
+    },
+    "locale": "en-US",
+    "reason": "ERROR",
+    "requestId": "amzn1.echo-api.request.312366ed-9c63-4acb-b838-1c28a0df8eb4",
+    "timestamp": "2026-10-24T18:47:35Z",
+    "type": "SessionEndedRequest"
+  },
+  "session": {
+    "application": {
+      "applicationId": "amzn1.ask.skill.00000000-0000-0000-0000-000000000000"
+    },
+    "attributes": {},
+    "new": false,
+    "sessionId": "amzn1.echo-api.session.TEST",
+    "user": {
+      "userId": "amzn1.ask.account.TEST"
+    }
+  },
+  "version": "1.0"
+}

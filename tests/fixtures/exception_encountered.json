@@ -1,0 +1,42 @@
+{
+  "context": {
+    "AudioPlayer": {
+      "offsetInMilliseconds": 0,
+      "playerActivity": "PLAYING",
+      "token": "bb337993-29e3-47f3-94f8-672671c4530c"
+    },
+    "Extensions": {
+      "available": {}
+    },
+    "System": {
+      "apiAccessToken": "test-token",
+      "apiEndpoint": "https://api.amazonalexa.com",
+      "application": {
+        "applicationId": "amzn1.ask.skill.00000000-0000-0000-0000-000000000000"
+      },
+      "device": {
+        "deviceId": "amzn1.ask.device.TEST",
+        "supportedInterfaces": {
+          "AudioPlayer": {}
+        }
+      },
+      "user": {
+        "userId": "amzn1.ask.account.TEST"
+      }
+    }
+  },
+  "request": {
+    "cause": {
+      "requestId": "amzn1.echo-api.request.0e9a3306-7b57-418c-bc03-1090e07c2620"
+    },
+    "error": {
+      "message": "An exception occurred while dispatching the request to the skill.",
+      "type": "INVALID_RESPONSE"
+    },
+    "locale": "en-US",
+    "requestId": "amzn1.echo-api.request.f91e50f4-7ada-463c-9514-e714c2bc773b",
+    "timestamp": "2026-10-24T18:55:18Z",
+    "type": "System.ExceptionEncountered"
+  },
+  "version": "1.0"
+}

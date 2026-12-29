@@ -1,0 +1,15 @@
+oscrypto-1.3.0-py3-none-any.whl is built from https://github.com/wbond/oscrypto
+commit d5f3437ed24257895ae1edd9e503cfb352e635a8 ("Make OpenSSL version regexes
+more robust", 2023), which was never released to PyPI.
+
+oscrypto 1.3.0 from PyPI reads the OpenSSL version with \d\.\d\.\d, so it fails
+on OpenSSL 3.5.10 and later (Debian 13 got it 2026-12-05) with
+"LibraryNotFoundError: Error detecting the version of libcrypto". Every Alexa
+request check imports it (ask-sdk-webservice-support -> certvalidator ->
+oscrypto), so the service crashes on startup.
+
+deploy.sh installs this wheel over the PyPI one. For a dev venv:
+  .venv/bin/pip install --no-deps --force-reinstall deploy/wheels/*.whl
+Drop it once oscrypto releases a version newer than 1.3.0.
+
+sha256 376cbe478fbc5ee0383334ea74ff9182e9aad517aa5f0b0960cb5d7fa30b948e
