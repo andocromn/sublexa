@@ -29,17 +29,17 @@ it first, and keep it current with the code.
 
 ## Git and GitHub
 
-- Work happens on branches and reaches `master` through a pull request the owner approves. The first
-  version 2 commits are the one exception.
-- There are no automatic checks on GitHub. Run the tests before pushing, and say so in the pull
-  request.
+- The owner's changes can go straight to `master`. A branch and pull request are optional, and useful
+  for bigger changes. Contributors open a pull request, which the owner approves.
+- Ask the owner before pushing to `master`.
+- There are no automatic checks on GitHub, so run the tests before pushing.
 - Never force-push a shared branch.
 - The commit message or pull request says why a change was made, not only what changed.
 
 ## Tests
 
 - Run them with `.venv/bin/python -m pytest`. They use a fake Airsonic and need no server or Echo.
-- Tests change with the code, and the pull request says which ones changed and why.
+- Tests change with the code, and the commit message or pull request says which ones changed and why.
 - **Never weakened** without the owner's agreement:
   - `test_unsigned_request_rejected_when_verifying`: requests not signed by Amazon are refused
   - `test_wrong_skill_id_is_rejected`: requests for another skill are refused
